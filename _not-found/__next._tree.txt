@@ -1,4 +1,4 @@
 :HL["/OurWay-Pages/_next/static/chunks/3z3y2t8ynu2sz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qRFasAv4rMOtqdgjZ2uPG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BETIspL9KVxlGUw18I9Pv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
